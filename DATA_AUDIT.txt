@@ -1,0 +1,24 @@
+Assignment 3 – Sales Dataset Audit
+===================================
+Rows in source Sales Orders.csv: 7,991
+Rows in combined dataset: 7,991
+Columns in combined dataset: 42
+Duplicate order rows in source: 0
+Duplicate order numbers: 0
+Missing values in final dataset: 0
+Order date range: 2018-05-31 to 2020-12-30
+Currency codes: USD
+
+Join validation:
+Customer, store, product, sales team and state-region lookups all matched for every order.
+
+Calculated measures (derived from source fields):
+Gross Sales = Order Quantity × Unit Price
+Discount Amount = Gross Sales × Discount Applied
+Net Sales = Gross Sales − Discount Amount
+Total Cost = Order Quantity × Unit Cost
+Gross Profit = Net Sales − Total Cost
+Profit Margin = Gross Profit ÷ Net Sales
+
+Note: Unit Price and Unit Cost were stored as comma-formatted text in the CSV and were converted to numeric values.
+Negative gross-profit orders are retained; they should be investigated rather than silently removed.
