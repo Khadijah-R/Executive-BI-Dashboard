@@ -3,6 +3,14 @@
 
 An interactive Business Intelligence dashboard built with Python, Streamlit, Pandas, and Plotly.
 
+## Live Dashboard
+
+(https://executive-bi-dashboard-hc6u9vtvxvparnd4lgjcom.streamlit.app/)
+
+## GitHub Repository
+
+(https://github.com/Khadijah-R/Executive-BI-Dashboard)
+
 ## Project Overview
 
 This project analyzes sales performance and profitability using an interactive dashboard. It helps users explore business performance through KPIs, filters, visualizations, and automated insights.
